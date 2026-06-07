@@ -1,0 +1,7 @@
+li a:hover{
+    background-color: black;
+    color: white !important
+}
+li a{
+    border-radius: 20%;
+}
